@@ -1163,6 +1163,37 @@ html,body{width:100%;min-width:0;margin:0;overflow:hidden}
 }
 
 </style>
+<style id="mobile-ui-scale88">
+/* User-requested 88% UI density, with reciprocal dimensions to keep the viewport filled. */
+:root{
+ --mobile-ui-scale:.88;
+ --mobile-safe-top:calc(env(safe-area-inset-top,0px) / var(--mobile-ui-scale));
+ --mobile-safe-bottom:calc(env(safe-area-inset-bottom,0px) / var(--mobile-ui-scale));
+}
+.phone{
+ zoom:var(--mobile-ui-scale);
+ width:calc(100% / var(--mobile-ui-scale))!important;
+ max-width:calc(100% / var(--mobile-ui-scale))!important;
+ height:calc(var(--mobile-viewport-height) / var(--mobile-ui-scale))!important;
+ max-height:calc(100dvh / var(--mobile-ui-scale));
+}
+@media(min-width:768px) and (pointer:fine){
+ .phone{
+  width:calc(440px / var(--mobile-ui-scale))!important;
+  max-width:calc(440px / var(--mobile-ui-scale))!important;
+  height:min(calc(956px / var(--mobile-ui-scale)),calc((100dvh - 32px) / var(--mobile-ui-scale)))!important;
+ }
+}
+
+</style>
+<style id="mobile-process-restored">
+.jx-app .sm-process{min-height:36px;font-size:13px;color:#536b87!important;gap:7px;margin-bottom:10px;padding:0 0 6px}
+.sm-process .pr-process-mark{width:13px;height:13px;border:1.5px solid #cadcf2;border-top-color:#3777da;border-radius:50%;animation:gu-spin .8s linear infinite;flex-shrink:0}
+.sm-process>.ico{width:16px;height:16px;flex-shrink:0;color:#3777da}
+.sm-process>.ico:last-child{width:13px;height:13px;margin-left:2px;color:#7089a6}
+@media(prefers-reduced-motion:reduce){.sm-process .pr-process-mark{animation:none}}
+
+</style>
 </head><body>
 <svg width="0" height="0" style="position:absolute"><defs>
 <symbol id="i-home" viewBox="0 0 24 24"><path d="m3 11 9-8 9 8v9a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/></symbol><symbol id="i-project" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 5V3h8v2M3 11h18M10 11v2h4v-2"/></symbol><symbol id="i-clue" viewBox="0 0 24 24"><path d="M9 18h6M10 22h4M8.5 15.5A7 7 0 1 1 15.5 15.5c-1 .8-1.5 1.4-1.5 2.5h-4c0-1.1-.5-1.7-1.5-2.5z"/></symbol><symbol id="i-app" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><path d="M17.5 14v7M14 17.5h7"/></symbol><symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></symbol><symbol id="i-bell" viewBox="0 0 24 24"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/></symbol><symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></symbol><symbol id="i-spark" viewBox="0 0 24 24"><path d="m12 3 1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8zM19 17l.8 2.2L22 20l-2.2.8L19 23l-.8-2.2L16 20l2.2-.8z"/></symbol><symbol id="i-arrow" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol><symbol id="i-back" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></symbol><symbol id="i-more" viewBox="0 0 24 24"><circle cx="5" cy="12" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/></symbol><symbol id="i-filter" viewBox="0 0 24 24"><path d="M4 5h16M7 12h10M10 19h4"/></symbol><symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol><symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol><symbol id="i-alert" viewBox="0 0 24 24"><path d="m12 3 10 18H2zM12 9v5M12 18h.01"/></symbol><symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol><symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-8 8H5l-3 2 1-5a9 9 0 1 1 18-5z"/></symbol><symbol id="i-doc" viewBox="0 0 24 24"><path d="M6 2h8l4 4v16H6zM14 2v5h5M9 12h6M9 16h6"/></symbol><symbol id="i-building" viewBox="0 0 24 24"><path d="M4 22V4h11v18M15 9h5v13M8 8h3M8 12h3M8 16h3M18 13v3M2 22h20"/></symbol><symbol id="i-dynamic" viewBox="0 0 24 24"><path d="M3 18 9 12l4 4 8-10M16 6h5v5"/></symbol><symbol id="i-team" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2"/><path d="M3 20a6 6 0 0 1 12 0M14 14a5 5 0 0 1 7 4.5"/></symbol><symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></symbol><symbol id="i-map" viewBox="0 0 24 24"><path d="m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3zM9 3v15M15 6v15"/></symbol><symbol id="i-mic" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="12" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v4M8 22h8"/></symbol><symbol id="i-attach" viewBox="0 0 24 24"><path d="m20 12-8 8a6 6 0 0 1-8-8l9-9a4 4 0 0 1 6 6l-9 9a2 2 0 0 1-3-3l8-8"/></symbol><symbol id="i-camera" viewBox="0 0 24 24"><path d="M3 8h4l2-3h6l2 3h4v12H3z"/><circle cx="12" cy="14" r="4"/></symbol><symbol id="i-env" viewBox="0 0 24 24"><path d="M12 21V10M7 14c-4-1-5-5-4-9 4 0 8 1 9 5M17 13c4-1 5-4 4-8-4 0-8 1-9 5"/></symbol><symbol id="i-send" viewBox="0 0 24 24"><path d="m3 3 18 9-18 9 4-9zM7 12h14"/></symbol>
@@ -1665,7 +1696,12 @@ const sm={message:''};
 const smFinishBefore=jfinish;jfinish=function(m){m.processingStarted=Date.now();delete m.processingEnded;smFinishBefore(m);};
 const smStoreBefore=jstore;jstore=function(){for(const s of jx.sessions)for(const m of s.messages||[])if(m.role==='assistant'&&m.status==='done'&&m.processingStarted&&!m.processingEnded)m.processingEnded=Date.now();smStoreBefore();};
 const smSendBefore=jsend;jsend=function(){const q=jx.draft,known=new Set((jnow()?.messages||[]).map(m=>m.id));const r=smSendBefore();for(const m of jnow()?.messages||[])if(m.role==='assistant'&&!known.has(m.id)){m.mobileExpert=/(?:生成|撰写|写一份|做一份|出一份|制定|整理).{0,30}(?:报告|方案)|(?:报告|方案).{0,15}(?:生成|撰写)/.test(q)?m.mobileExpert||(/报告/.test(q)?'企研报告':'接待方案'):'';}return r;};
-function smProcess(m){const label=m.status==='running'?'正在处理':m.status==='stopped'?'已停止':m.processingEnded?'用时 '+Math.max(1,Math.round((m.processingEnded-m.processingStarted)/1000))+' 秒':'查看处理过程';return `<button class="sm-process" data-sm="process" data-id="${m.id}">${label}${ic('arrow')}</button>`;}
+function smProcess(m){
+ const running=m.status==='running',stopped=m.status==='stopped',failed=m.status==='failed'||m.generationError||m.error;
+ const elapsed=Number.isFinite(m.processingStarted)&&Number.isFinite(m.processingEnded)?Math.max(1,Math.round((m.processingEnded-m.processingStarted)/1000)):null;
+ const label=running?'思考中…':stopped?'思考已停止 · 查看过程':failed?'处理未完成 · 查看过程':'思考过程'+(elapsed?' · 用时 '+elapsed+' 秒':'');
+ return `<button class="sm-process" data-sm="process" data-id="${je(m.id)}" aria-label="${je(label)}">${running?'<i class="pr-process-mark" aria-hidden="true"></i>':ic(stopped?'clock':failed?'alert':'check')}<span>${label}</span>${ic('arrow')}</button>`;
+}
 function smSources(m){return m.references?.length?`<button class="sm-sources" data-kb="citations" data-mid="${m.id}">${ic('doc')}引用资料 ${m.references.length}${ic('arrow')}</button>`:'';}
 function smNumbers(m){const s=jnow(),at=s?.messages.indexOf(m),qs=(s?.messages.slice(0,at)||[]).filter(x=>x.role==='user').map(x=>x.q);const candidates=[];for(const q of qs)for(const line of q.split(/[\n；;]/)){const matches=[...line.matchAll(/(?:预算(?:金额)?|拟投资|投资额)[为约：:\s]*([0-9]+(?:\.[0-9]+)?)\s*(亿元|万元|元)/g)];for(const x of matches)candidates.push({label:line.slice(0,x.index).trim().replace(/[，,：:]$/,'')||'本次提供',value:Number(x[1])*(x[2]==='亿元'?10000:x[2]==='元'?0.0001:1),display:x[1]+x[2]});}const rows=candidates.slice(-20).sort((a,b)=>b.value-a.value);return rows;}
 function smPlain(m){const q=m.q||'',refs=m.references||[],texts=[...(m.files||[]).map(f=>f.textContent||''),...refs.map(r=>r.excerpt||r.textContent||'')].filter(Boolean);
@@ -1680,7 +1716,7 @@ const smAnswerBefore=janswer;janswer=function(m){if(['task-created','schedule-de
 const smActionsBefore=mcActions;mcActions=function(m){const html=smActionsBefore(m);return html.replace('<span></span>','').replace(/(<button data-mc="retry"[\s\S]*?<\/button>)/,'') .replace('</div>',`<button data-mc="retry" class="sm-retry" data-mid="${m.id}" aria-label="重新生成回答" title="重新生成" ${jnow()?.messages.some(x=>x.status==='running')?'disabled':''}>${mcIcon('retry')}</button></div>`);};
 jlNext=function(){return '';};
 const smAiBefore=ai;ai=function(){return smAiBefore();};
-const smSheetBefore=jsheet;jsheet=function(){if(jx.sheet==='sm-process'){const m=jnow()?.messages.find(m=>m.id===sm.message);if(!m)return '';return mwSheet('处理过程',`<ol class="sm-process-list"><li>${ic('chat')}<span>已接收本次提问</span></li><li>${ic('doc')}<span>${(m.files||[]).length?'选用 '+m.files.length+' 份附件':'本次未选用附件'}</span></li>${(m.files||[]).map(f=>`<li class="sm-process-source"><span>${je(f.name)}</span></li>`).join('')}<li>${ic('search')}<span>${m.references?.length?'引用 '+m.references.length+' 份资料':'未命中可引用的资料'}</span></li>${(m.references||[]).map(r=>`<li><button data-sm="reference" data-id="${je(r.id)}">${je(r.name)}${ic('arrow')}</button></li>`).join('')}<li>${ic('check')}<span>${m.status==='running'?'正在整理内容':m.status==='done'?'已完成回答'+(m.generatedTitle?'并生成报告文件':''):'处理已停止'}</span></li></ol>${m.references?.length?`<button class="mw-secondary" data-kb="citations" data-mid="${m.id}">查看引用资料与原文</button>`:''}`);}return smSheetBefore();};
+const smSheetBefore=jsheet;jsheet=function(){if(jx.sheet==='sm-process'){const m=jnow()?.messages.find(m=>m.id===sm.message);if(!m)return '';return mwSheet('思考过程',`<ol class="sm-process-list"><li>${ic('chat')}<span>已接收本次提问</span></li><li>${ic('doc')}<span>${(m.files||[]).length?'选用 '+m.files.length+' 份附件':'本次未选用附件'}</span></li>${(m.files||[]).map(f=>`<li class="sm-process-source"><span>${je(f.name)}</span></li>`).join('')}<li>${ic('search')}<span>${m.references?.length?'引用 '+m.references.length+' 份资料':'未命中可引用的资料'}</span></li>${(m.references||[]).map(r=>`<li><button data-sm="reference" data-id="${je(r.id)}">${je(r.name)}${ic('arrow')}</button></li>`).join('')}<li>${ic('check')}<span>${m.status==='running'?'正在整理内容':m.status==='done'?'已完成回答'+(m.generatedTitle?'并生成报告文件':''):m.status==='stopped'?'处理已停止':'处理未完成'}</span></li></ol>${m.references?.length?`<button class="mw-secondary" data-kb="citations" data-mid="${m.id}">查看引用资料与原文</button>`:''}`);}return smSheetBefore();};
 document.addEventListener('click',e=>{const b=e.target.closest('[data-sm]');if(!b)return;e.preventDefault();e.stopImmediatePropagation();if(b.dataset.sm==='process'){sm.message=b.dataset.id;kb.messageId=b.dataset.id;dbOpen('sm-process');}if(b.dataset.sm==='reference'){const m=jnow()?.messages.find(m=>m.id===sm.message);kb.messageId=m.id;kb.reference=m.references.find(r=>r.id===b.dataset.id);dbOpen('kb-original');}},true);
 
 function smRiver(){return `<svg class="sm-river" viewBox="0 0 420 120" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><defs><linearGradient id="sm-sky" x2="0" y2="1"><stop stop-color="#d4ebfc" stop-opacity="0"/><stop offset="1" stop-color="#c5e0f3" stop-opacity=".8"/></linearGradient></defs><path d="M0 75Q90 20 180 65T420 25V120H0Z" fill="url(#sm-sky)"/><g fill="#a8cfe9" opacity=".75"><path d="M214 92V65h15v27m6 0V48h14v44m8 0V58h18v34m6 0V30h17v62m7 0V51h20v41m6 0V15h17v77m7 0V45h22v47m6 0V60h23v32m5 0V38h15v54"/></g><g stroke="#e5f4ff" stroke-width="2" opacity=".8"><path d="M220 67v23m20-40v40m23-30v30m24-58v58m24-37v37m26-73v73m25-43v43m26-28v28"/></g><g fill="none" stroke="#83bddf" stroke-width="2"><path d="M0 94h420M38 94l32-49 15 49M70 45v49M24 92l46-47 33 47"/></g><path d="M0 96h420v24H0Z" fill="#d8ecfa" opacity=".55"/><path d="M0 101Q180 108 420 98" fill="none" stroke="#afd4eb"/></svg>`;}
@@ -2073,7 +2109,7 @@ guNode=function(n,m,disabled=false){
   return qsNodeBefore(n,m,disabled);
 };
 const qsAnswerBefore=janswer;
-janswer=function(m){const t=document.createElement('template');t.innerHTML=qsAnswerBefore(m);t.content.querySelectorAll('.sm-process').forEach(n=>n.remove());return t.innerHTML;};
+janswer=function(m){return qsAnswerBefore(m);};
 const pxHomeBefore=ai;
 ai=function(){
   const html=pxHomeBefore();if(mw.page||(jnow()?.messages||[]).length)return html;
